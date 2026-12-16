@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: nexus
+          POSTGRES_PASSWORD: nexus
+          POSTGRES_DB: nexus_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U nexus -d nexus_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://nexus:nexus@localhost:5432/nexus_test
+      DIRECT_URL: postgresql://nexus:nexus@localhost:5432/nexus_test
+      NEXUS_TEST_DATABASE_URL: postgresql://nexus:nexus@localhost:5432/nexus_test
+      SESSION_SECRET: ci-only-session-secret-at-least-32-characters-long
+      LLM_PROVIDER: mock
+      ADMIN_TOKEN: ci-only-admin-token-long-enough
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run test:db
+      - run: npm run build

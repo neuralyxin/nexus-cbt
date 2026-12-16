@@ -1,0 +1,292 @@
+- generic [active] [ref=f2e1]:
+  - link "Skip to main content मुख्य सामग्री पर जाएँ" [ref=f2e2] [cursor=pointer]:
+    - /url: "#main"
+    - generic [ref=f2e3]:
+      - generic [ref=f2e4]: Skip to main content
+      - generic [ref=f2e5]: मुख्य सामग्री पर जाएँ
+  - banner [ref=f2e6]:
+    - generic [ref=f2e7]:
+      - generic [ref=f2e9]:
+        - paragraph [ref=f2e10]: Nexus CBT
+        - heading "Good afternoon, Aarav नमस्कार, आरव" [level=1] [ref=f2e11]:
+          - generic [ref=f2e12]:
+            - generic [ref=f2e13]: Good afternoon, Aarav
+            - generic [ref=f2e14]: नमस्कार, आरव
+      - generic [ref=f2e15]:
+        - radiogroup "Stream" [ref=f2e16]:
+          - radio "Physics, Chemistry, Mathematics" [checked] [ref=f2e17]: PCM
+          - radio "Physics, Chemistry, Biology" [ref=f2e18]: PCB
+        - generic [ref=f2e19]: Class 12 · कक्षा 12
+        - generic [ref=f2e21]:
+          - generic [ref=f2e22]:
+            - generic [ref=f2e23]: Target · लक्ष्य
+            - text: ":"
+          - text: NEET
+        - generic [ref=f2e24]:
+          - radiogroup "Content language" [ref=f2e25]:
+            - radio "English" [ref=f2e26]: EN
+            - radio "हिन्दी" [ref=f2e27]: हिं
+            - radio "English and हिन्दी" [checked] [ref=f2e28]: Both
+          - button "Account menu" [ref=f2e30]: A
+  - main [ref=f2e31]:
+    - generic [ref=f2e32]:
+      - region [ref=f2e99]:
+        - heading "Daily study streak दैनिक अध्ययन स्ट्रीक" [level=2] [ref=f2e100]:
+          - generic [ref=f2e101]:
+            - generic [ref=f2e102]: Daily study streak
+            - generic [ref=f2e103]: दैनिक अध्ययन स्ट्रीक
+        - generic [ref=f2e105]:
+          - paragraph [ref=f2e106]:
+            - generic [ref=f2e107]: "0"
+            - generic [ref=f2e109]:
+              - generic [ref=f2e110]: days
+              - generic [ref=f2e111]: दिन
+          - paragraph [ref=f2e112]:
+            - generic [ref=f2e113]:
+              - generic [ref=f2e114]: "Longest streak: 0 days"
+              - generic [ref=f2e115]: "सबसे लंबी स्ट्रीक: 0 दिन"
+        - list "This week, Monday to Sunday" [ref=f2e120]:
+          - 'listitem "Monday: missed" [ref=f2e121]':
+            - generic [ref=f2e124]:
+              - generic [ref=f2e125]: Mon
+              - generic [ref=f2e126]: सोम
+          - 'listitem "Tuesday: today" [ref=f2e127]':
+            - generic [ref=f2e130]:
+              - generic [ref=f2e131]: Tue
+              - generic [ref=f2e132]: मंगल
+          - 'listitem "Wednesday: upcoming" [ref=f2e133]':
+            - generic [ref=f2e136]:
+              - generic [ref=f2e137]: Wed
+              - generic [ref=f2e138]: बुध
+          - 'listitem "Thursday: upcoming" [ref=f2e139]':
+            - generic [ref=f2e142]:
+              - generic [ref=f2e143]: Thu
+              - generic [ref=f2e144]: गुरु
+          - 'listitem "Friday: upcoming" [ref=f2e145]':
+            - generic [ref=f2e148]:
+              - generic [ref=f2e149]: Fri
+              - generic [ref=f2e150]: शुक्र
+          - 'listitem "Saturday: upcoming" [ref=f2e151]':
+            - generic [ref=f2e154]:
+              - generic [ref=f2e155]: Sat
+              - generic [ref=f2e156]: शनि
+          - 'listitem "Sunday: upcoming" [ref=f2e157]':
+            - generic [ref=f2e160]:
+              - generic [ref=f2e161]: Sun
+              - generic [ref=f2e162]: रवि
+        - generic [ref=f2e163]:
+          - progressbar "0 of 3 tests done today" [ref=f2e164]:
+            - generic [ref=f2e168]: 0/3
+          - generic [ref=f2e170]:
+            - paragraph [ref=f2e171]:
+              - generic [ref=f2e172]:
+                - generic [ref=f2e173]: Today's goal
+                - generic [ref=f2e174]: आज का लक्ष्य
+            - paragraph [ref=f2e175]:
+              - generic [ref=f2e176]:
+                - generic [ref=f2e177]: 0 of 3 tests
+                - generic [ref=f2e178]: 3 में से 0 टेस्ट
+            - paragraph [ref=f2e179]:
+              - generic [ref=f2e180]:
+                - generic [ref=f2e181]: 3 more tests to reach today's goal
+                - generic [ref=f2e182]: आज का लक्ष्य पूरा करने के लिए 3 टेस्ट और
+        - generic [ref=f2e187]:
+          - paragraph [ref=f2e188]:
+            - generic [ref=f2e189]:
+              - generic [ref=f2e190]: No streak freezes
+              - generic [ref=f2e191]: कोई स्ट्रीक फ्रीज़ नहीं
+          - paragraph [ref=f2e192]:
+            - generic [ref=f2e193]:
+              - generic [ref=f2e194]: Earn a freeze with every 7-day streak. Next one in 7 days.
+              - generic [ref=f2e195]: हर 7 दिन की स्ट्रीक पर एक फ्रीज़ मिलता है। अगला 7 दिन में।
+      - region [ref=f2e196]:
+        - generic [ref=f2e197]:
+          - generic [ref=f2e202]:
+            - heading "Build a custom test अपना टेस्ट बनाएँ" [level=2] [ref=f2e203]:
+              - generic [ref=f2e204]:
+                - generic [ref=f2e205]: Build a custom test
+                - generic [ref=f2e206]: अपना टेस्ट बनाएँ
+            - paragraph [ref=f2e207]:
+              - generic [ref=f2e208]:
+                - generic [ref=f2e209]: Pick chapters, pattern and length. We build it in seconds.
+                - generic [ref=f2e210]: अध्याय, पैटर्न और प्रश्नों की संख्या चुनें। टेस्ट कुछ ही सेकंड में तैयार।
+          - link "Build a custom test अपना टेस्ट बनाएँ" [ref=f2e211] [cursor=pointer]:
+            - /url: /tests/new
+            - generic [ref=f2e212]:
+              - generic [ref=f2e213]: Build a custom test
+              - generic [ref=f2e214]: अपना टेस्ट बनाएँ
+      - region [ref=f2e217]:
+        - generic [ref=f2e219]:
+          - heading "Physics भौतिक विज्ञान" [level=3] [ref=f2e226]:
+            - generic [ref=f2e227]:
+              - generic [ref=f2e228]: Physics
+              - generic [ref=f2e229]: भौतिक विज्ञान
+          - generic [ref=f2e230]:
+            - paragraph [ref=f2e231]: —
+            - paragraph [ref=f2e232]:
+              - generic [ref=f2e233]:
+                - generic [ref=f2e234]: Accuracy
+                - generic [ref=f2e235]: सटीकता
+        - generic [ref=f2e236]:
+          - generic [ref=f2e237]:
+            - generic [ref=f2e239]:
+              - generic [ref=f2e240]: Chapters practised
+              - generic [ref=f2e241]: अभ्यास किए गए अध्याय
+            - generic [ref=f2e242]: 0/14
+          - progressbar "0 of 14 chapters practised" [ref=f2e243]
+          - paragraph [ref=f2e244]:
+            - generic [ref=f2e245]:
+              - generic [ref=f2e246]: Not started yet
+              - generic [ref=f2e247]: अभी शुरू नहीं किया
+        - generic [ref=f2e248]:
+          - link "Start test टेस्ट शुरू करें" [ref=f2e249] [cursor=pointer]:
+            - /url: /tests/new?subject=physics
+            - generic [ref=f2e250]:
+              - generic [ref=f2e251]: Start test
+              - generic [ref=f2e252]: टेस्ट शुरू करें
+          - link "Browse chapters अध्याय देखें" [ref=f2e253] [cursor=pointer]:
+            - /url: /subjects/physics
+            - generic [ref=f2e254]:
+              - generic [ref=f2e255]: Browse chapters
+              - generic [ref=f2e256]: अध्याय देखें
+      - region [ref=f2e257]:
+        - generic [ref=f2e259]:
+          - heading "Chemistry रसायन विज्ञान" [level=3] [ref=f2e263]:
+            - generic [ref=f2e264]:
+              - generic [ref=f2e265]: Chemistry
+              - generic [ref=f2e266]: रसायन विज्ञान
+          - generic [ref=f2e267]:
+            - paragraph [ref=f2e268]: —
+            - paragraph [ref=f2e269]:
+              - generic [ref=f2e270]:
+                - generic [ref=f2e271]: Accuracy
+                - generic [ref=f2e272]: सटीकता
+        - generic [ref=f2e273]:
+          - generic [ref=f2e274]:
+            - generic [ref=f2e276]:
+              - generic [ref=f2e277]: Chapters practised
+              - generic [ref=f2e278]: अभ्यास किए गए अध्याय
+            - generic [ref=f2e279]: 0/10
+          - progressbar "0 of 10 chapters practised" [ref=f2e280]
+          - paragraph [ref=f2e281]:
+            - generic [ref=f2e282]:
+              - generic [ref=f2e283]: Not started yet
+              - generic [ref=f2e284]: अभी शुरू नहीं किया
+        - generic [ref=f2e285]:
+          - link "Start test टेस्ट शुरू करें" [ref=f2e286] [cursor=pointer]:
+            - /url: /tests/new?subject=chemistry
+            - generic [ref=f2e287]:
+              - generic [ref=f2e288]: Start test
+              - generic [ref=f2e289]: टेस्ट शुरू करें
+          - link "Browse chapters अध्याय देखें" [ref=f2e290] [cursor=pointer]:
+            - /url: /subjects/chemistry
+            - generic [ref=f2e291]:
+              - generic [ref=f2e292]: Browse chapters
+              - generic [ref=f2e293]: अध्याय देखें
+      - region [ref=f2e294]:
+        - generic [ref=f2e296]:
+          - heading "Mathematics गणित" [level=3] [ref=f2e300]:
+            - generic [ref=f2e301]:
+              - generic [ref=f2e302]: Mathematics
+              - generic [ref=f2e303]: गणित
+          - generic [ref=f2e304]:
+            - paragraph [ref=f2e305]: —
+            - paragraph [ref=f2e306]:
+              - generic [ref=f2e307]:
+                - generic [ref=f2e308]: Accuracy
+                - generic [ref=f2e309]: सटीकता
+        - generic [ref=f2e310]:
+          - generic [ref=f2e311]:
+            - generic [ref=f2e313]:
+              - generic [ref=f2e314]: Chapters practised
+              - generic [ref=f2e315]: अभ्यास किए गए अध्याय
+            - generic [ref=f2e316]: 0/13
+          - progressbar "0 of 13 chapters practised" [ref=f2e317]
+          - paragraph [ref=f2e318]:
+            - generic [ref=f2e319]:
+              - generic [ref=f2e320]: Not started yet
+              - generic [ref=f2e321]: अभी शुरू नहीं किया
+        - generic [ref=f2e322]:
+          - link "Start test टेस्ट शुरू करें" [ref=f2e323] [cursor=pointer]:
+            - /url: /tests/new?subject=maths
+            - generic [ref=f2e324]:
+              - generic [ref=f2e325]: Start test
+              - generic [ref=f2e326]: टेस्ट शुरू करें
+          - link "Browse chapters अध्याय देखें" [ref=f2e327] [cursor=pointer]:
+            - /url: /subjects/maths
+            - generic [ref=f2e328]:
+              - generic [ref=f2e329]: Browse chapters
+              - generic [ref=f2e330]: अध्याय देखें
+      - region [ref=f2e331]:
+        - heading "Upcoming mock tests आने वाले मॉक टेस्ट" [level=2] [ref=f2e333]:
+          - generic [ref=f2e334]:
+            - generic [ref=f2e335]: Upcoming mock tests
+            - generic [ref=f2e336]: आने वाले मॉक टेस्ट
+        - generic [ref=f2e337]:
+          - tablist [ref=f2e338]:
+            - tab "This week इस सप्ताह" [selected] [ref=f2e339]:
+              - generic [ref=f2e340]:
+                - generic [ref=f2e341]: This week
+                - generic [ref=f2e342]: इस सप्ताह
+            - tab "This month इस महीने" [ref=f2e343]:
+              - generic [ref=f2e344]:
+                - generic [ref=f2e345]: This month
+                - generic [ref=f2e346]: इस महीने
+          - tabpanel "This week इस सप्ताह" [ref=f2e347]:
+            - generic [ref=f2e348]:
+              - generic [ref=f2e352]:
+                - paragraph [ref=f2e353]:
+                  - generic [ref=f2e354]:
+                    - generic [ref=f2e355]: No tests scheduled
+                    - generic [ref=f2e356]: कोई टेस्ट निर्धारित नहीं
+                - paragraph [ref=f2e357]:
+                  - generic [ref=f2e358]:
+                    - generic [ref=f2e359]: Pick a date and we will remind you before it starts.
+                    - generic [ref=f2e360]: तारीख चुनें, शुरू होने से पहले हम याद दिलाएँगे।
+              - link "Schedule a test टेस्ट निर्धारित करें" [ref=f2e361] [cursor=pointer]:
+                - /url: /tests/schedule
+                - generic [ref=f2e362]:
+                  - generic [ref=f2e363]: Schedule a test
+                  - generic [ref=f2e364]: टेस्ट निर्धारित करें
+      - region [ref=f2e365]:
+        - heading "Weakness analysis कमज़ोरी विश्लेषण" [level=2] [ref=f2e367]:
+          - generic [ref=f2e368]:
+            - generic [ref=f2e369]: Weakness analysis
+            - generic [ref=f2e370]: कमज़ोरी विश्लेषण
+        - generic [ref=f2e371]:
+          - generic [ref=f2e375]:
+            - paragraph [ref=f2e376]:
+              - generic [ref=f2e377]:
+                - generic [ref=f2e378]: Take your first test to unlock insights
+                - generic [ref=f2e379]: अंतर्दृष्टि पाने के लिए अपना पहला टेस्ट दें
+            - paragraph [ref=f2e380]:
+              - generic [ref=f2e381]:
+                - generic [ref=f2e382]: After a few tests we show which chapters need focus and what to do next.
+                - generic [ref=f2e383]: कुछ टेस्ट के बाद हम बताएँगे कि किन अध्यायों पर ध्यान देना है और आगे क्या करना है।
+          - link "Build a custom test अपना टेस्ट बनाएँ" [ref=f2e384] [cursor=pointer]:
+            - /url: /tests/new
+            - generic [ref=f2e385]:
+              - generic [ref=f2e386]: Build a custom test
+              - generic [ref=f2e387]: अपना टेस्ट बनाएँ
+      - region [ref=f2e388]:
+        - heading "Recent results हाल के परिणाम" [level=2] [ref=f2e390]:
+          - generic [ref=f2e391]:
+            - generic [ref=f2e392]: Recent results
+            - generic [ref=f2e393]: हाल के परिणाम
+        - generic [ref=f2e394]:
+          - generic [ref=f2e398]:
+            - paragraph [ref=f2e399]:
+              - generic [ref=f2e400]:
+                - generic [ref=f2e401]: No results yet
+                - generic [ref=f2e402]: अभी कोई परिणाम नहीं
+            - paragraph [ref=f2e403]:
+              - generic [ref=f2e404]:
+                - generic [ref=f2e405]: Your last 5 tests will appear here with a link to review each one.
+                - generic [ref=f2e406]: आपके पिछले 5 टेस्ट यहाँ दिखेंगे, हर एक की समीक्षा के लिंक के साथ।
+          - link "Build a custom test अपना टेस्ट बनाएँ" [ref=f2e407] [cursor=pointer]:
+            - /url: /tests/new
+            - generic [ref=f2e408]:
+              - generic [ref=f2e409]: Build a custom test
+              - generic [ref=f2e410]: अपना टेस्ट बनाएँ
+  - button "Open Next.js Dev Tools" [ref=f2e94] [cursor=pointer]
+  - alert [ref=f2e98]

@@ -1,0 +1,8 @@
+- generic [active] [ref=f40e1]:
+  - main [ref=f40e2]:
+    - status [ref=f40e3]:
+      - generic [ref=f40e4]:
+        - generic [ref=f40e5]: Loading your results
+        - generic [ref=f40e6]: आपके परिणाम लोड हो रहे हैं
+  - button "Open Next.js Dev Tools" [ref=f40e15] [cursor=pointer]
+  - alert [ref=f40e19]

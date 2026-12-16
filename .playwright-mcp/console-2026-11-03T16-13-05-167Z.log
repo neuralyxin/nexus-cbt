@@ -1,0 +1,115 @@
+[      69ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[      75ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   22603ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://localhost:3100/api/attempts/cmw0vyzhd007nujobyu6hp10k/sync:0
+[   24629ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://localhost:3100/api/attempts/cmw0vyzhd007nujobyu6hp10k/sync:0
+[   49871ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:3100/api/attempts/cmw0vyzhd007nujobyu6hp10k/sync:0
+[   51479ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   51484ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   52732ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ http://localhost:3100/api/attempts/cmw0vyzhd007nujobyu6hp10k/sync:0
+[   71762ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ http://localhost:3100/api/attempts/cmw0vyzhd007nujobyu6hp10k/submit:0
+[   92334ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   92334ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   92357ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   92414ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   92423ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  100616ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  100621ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  100758ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  100766ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  144113ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  144143ms] [LOG] [Fast Refresh] done in 4ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  145199ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  145205ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  168341ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  168346ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  168528ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  168534ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  178700ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  178728ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  179554ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  179560ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  179633ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  179637ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  193770ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37656469ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37656482ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37656573ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37656579ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37767363ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37767369ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37767457ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37767462ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37769157ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37769162ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37782999ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37783025ms] [LOG] [Fast Refresh] done in 126ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[37784574ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37785576ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37786578ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37787580ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37788583ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37793587ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37798664ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37803762ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37808864ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37813964ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37819050ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[37824084ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=NKvaV3F55JzhLiFoeYoRL' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43131298ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43131331ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43149756ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43149782ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43183567ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43183731ms] [LOG] [Fast Refresh] done in 270ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43219111ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43219118ms] [LOG] [Fast Refresh] done in 108ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43559003ms] [LOG] [Fast Refresh] done in 339960ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43559086ms] [LOG] [Fast Refresh] done in 339960ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43568176ms] [LOG] [Fast Refresh] done in 339960ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43625080ms] [LOG] [Fast Refresh] done in 406026ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43635519ms] [LOG] [Fast Refresh] done in 406026ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[43654914ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ http://localhost:3000/api/tests/generate:0
+[43654914ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ http://localhost:3000/api/tests/generate:0
+[43654915ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ http://localhost:3000/api/tests/generate:0
+[43655924ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43656927ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43657931ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43658935ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43659941ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43664949ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43799497ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43804520ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43808858ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43809532ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43811022ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43811756ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43813222ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43813423ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43813606ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43814582ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43816172ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43817536ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/api/tests/generate:0
+[43819636ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[43824728ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=WQAlfM9fERSvTG5IB91pD' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[44142827ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[44142854ms] [LOG] [HMR] connected @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[44153581ms] [ERROR] WebSocket connection to 'ws://localhost:3500/_next/hmr?id=rIJYurJ0KYxQiCICJwBm1' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[44154584ms] [ERROR] WebSocket connection to 'ws://localhost:3500/_next/hmr?id=rIJYurJ0KYxQiCICJwBm1' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[44155588ms] [ERROR] WebSocket connection to 'ws://localhost:3500/_next/hmr?id=rIJYurJ0KYxQiCICJwBm1' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[44156592ms] [ERROR] WebSocket connection to 'ws://localhost:3500/_next/hmr?id=rIJYurJ0KYxQiCICJwBm1' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[44157595ms] [ERROR] WebSocket connection to 'ws://localhost:3500/_next/hmr?id=rIJYurJ0KYxQiCICJwBm1' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[44162600ms] [ERROR] WebSocket connection to 'ws://localhost:3500/_next/hmr?id=rIJYurJ0KYxQiCICJwBm1' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3500/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256

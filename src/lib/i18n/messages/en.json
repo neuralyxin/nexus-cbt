@@ -1,0 +1,738 @@
+{
+  "lang": {
+    "label": "Content language"
+  },
+  "skip": "Skip to main content",
+  "loading": "Loading your dashboard",
+  "greeting": {
+    "welcome": "Welcome back, {name}",
+    "morning": "Good morning, {name}",
+    "afternoon": "Good afternoon, {name}",
+    "evening": "Good evening, {name}"
+  },
+  "top": {
+    "stream": "Stream",
+    "class": "Class {n}",
+    "target": "Target",
+    "account": "Account menu",
+    "editProfile": "Edit profile",
+    "reset": "Reset profile on this device"
+  },
+  "stream": {
+    "PCM": "Physics, Chemistry, Mathematics",
+    "PCB": "Physics, Chemistry, Biology"
+  },
+  "pattern": {
+    "UP_BOARD": "UP Board",
+    "JEE_MAIN": "JEE Main",
+    "JEE_ADV": "JEE Advanced",
+    "NEET": "NEET"
+  },
+  "subject": {
+    "physics": "Physics",
+    "chemistry": "Chemistry",
+    "maths": "Mathematics",
+    "biology": "Biology",
+    "accuracy": "Accuracy",
+    "chapters": "Chapters practised",
+    "chaptersAria": "{done} of {total} chapters practised",
+    "notStarted": "Not started yet",
+    "lastPracticed": "Last practised {days, plural, =0 {today} =1 {yesterday} other {# days ago}}",
+    "start": "Start test",
+    "viewChapters": "View chapters",
+    "browseChapters": "Browse chapters"
+  },
+  "streak": {
+    "title": "Daily study streak",
+    "unit": "{count, plural, one {day} other {days}}",
+    "longest": "Longest streak: {count, plural, one {# day} other {# days}}",
+    "weekLabel": "This week, Monday to Sunday",
+    "dayState": {
+      "done": "completed",
+      "frozen": "protected by a streak freeze",
+      "missed": "missed",
+      "today": "today",
+      "upcoming": "upcoming"
+    },
+    "dayLong": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    },
+    "dayShort": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "goalTitle": "Today's goal",
+    "goalProgress": "{done} of {target} tests",
+    "goalAria": "{done} of {target} tests done today",
+    "goalRemaining": "{count, plural, one {1 more test to reach today's goal} other {# more tests to reach today's goal}}",
+    "goalMet": "Goal complete. Well done!",
+    "freezes": "{count, plural, =0 {No streak freezes} one {1 streak freeze available} other {# streak freezes available}}",
+    "freezeRule": "A missed day uses a freeze instead of resetting your streak.",
+    "freezeNext": "Earn a freeze with every 7-day streak. Next one in {count, plural, one {# day} other {# days}}.",
+    "milestone": {
+      "7": "7 days of practice in a row!",
+      "30": "30 days in a row. Steady practice is paying off.",
+      "100": "100 days! That is real dedication."
+    }
+  },
+  "quick": {
+    "title": "Build a custom test",
+    "body": "Pick chapters, pattern and length. We build it in seconds.",
+    "build": "Build a custom test",
+    "continue": "Continue where you left off",
+    "resume": "Resume test",
+    "answered": "{done} of {total} answered",
+    "progressAria": "{done} of {total} questions answered"
+  },
+  "tests": {
+    "title": "Upcoming mock tests",
+    "tab": {
+      "week": "This week",
+      "month": "This month"
+    },
+    "toggleDetails": "Show or hide details",
+    "duration": "{min} min",
+    "questions": "{count} questions",
+    "countdown": {
+      "dh": "in {d}d {h}h",
+      "hm": "in {h}h {m}m",
+      "m": "in {m}m"
+    },
+    "closesIn": {
+      "dh": "closes in {d}d {h}h",
+      "hm": "closes in {h}h {m}m",
+      "m": "closes in {m}m"
+    },
+    "liveNow": "Live now",
+    "start": "Start",
+    "startDisabled": "Start opens when the test window begins.",
+    "chapters": "Chapters covered",
+    "chapterRef": "Class {cls} · Ch {num}",
+    "marking": "Marking scheme",
+    "addToCalendar": "Add to calendar",
+    "setReminder": "Set reminder",
+    "reminderOn": "Reminder set",
+    "empty": {
+      "title": "No tests scheduled",
+      "body": "Build a practice test whenever you are ready.",
+      "cta": "Schedule a test"
+    }
+  },
+  "weak": {
+    "title": "Weakness analysis",
+    "stat": {
+      "accuracy": "Overall accuracy",
+      "time": "Average time per question",
+      "target": "Target: {n} sec",
+      "attempted": "Questions attempted",
+      "week": "This week"
+    },
+    "unitSec": "sec",
+    "delta": {
+      "ptsUp": "Up {n} pts vs last week",
+      "ptsDown": "Down {n} pts vs last week",
+      "flat": "No change vs last week",
+      "faster": "{n} sec faster than last week",
+      "slower": "{n} sec slower than last week",
+      "moreUp": "{n} more than last week",
+      "moreDown": "{n} fewer than last week"
+    },
+    "chapters": {
+      "title": "Chapters to focus on"
+    },
+    "tableRegion": "Chapter accuracy table, scrolls sideways",
+    "tableCaption": "Chapters ordered by accuracy, lowest first. Column headers sort the table.",
+    "col": {
+      "subject": "Subject",
+      "chapter": "Chapter",
+      "accuracy": "Accuracy",
+      "attempts": "Attempts",
+      "avgTime": "Avg time",
+      "trend": "Trend",
+      "status": "Status",
+      "type": "Mistake type",
+      "count": "Count",
+      "share": "Share"
+    },
+    "accuracyAria": "{pct} percent accuracy",
+    "unlock": "Practice {count} more questions to unlock insights",
+    "time": {
+      "ms": "{m}m {s}s",
+      "s": "{s}s"
+    },
+    "trend": {
+      "up": "Up {n} pts",
+      "down": "Down {n} pts",
+      "flat": "Steady"
+    },
+    "status": {
+      "focus": "Needs focus",
+      "building": "Building",
+      "strong": "Strong",
+      "locked": "Not enough data"
+    },
+    "showAll": "Show all {count} chapters",
+    "showFewer": "Show fewer",
+    "mistakes": {
+      "title": "Where marks slip away",
+      "summary": "{total} tagged mistakes: {breakdown}."
+    },
+    "viewTable": "View as table",
+    "actions": {
+      "title": "Suggested practice"
+    },
+    "empty": {
+      "title": "Take your first test to unlock insights",
+      "body": "After a few tests we show which chapters need focus and what to do next."
+    }
+  },
+  "mistake": {
+    "conceptual": "Conceptual",
+    "calculation": "Calculation",
+    "misread": "Misread",
+    "time": "Time pressure",
+    "skipped": "Not attempted"
+  },
+  "recent": {
+    "title": "Recent results",
+    "empty": {
+      "title": "No results yet",
+      "body": "Your last 5 tests will appear here with a link to review each one."
+    },
+    "openAria": "{title}: {score} out of {total}. Open review"
+  },
+  "error": {
+    "title": "We couldn't load this",
+    "body": "Check your connection and try again. Nothing you've done is lost.",
+    "retry": "Try again"
+  },
+  "onboard": {
+    "title": "Let's set up your practice",
+    "subtitle": "Four quick choices. You can change them any time.",
+    "stream": "Your stream",
+    "class": "Your class",
+    "targets": "Target exams (choose one or more)",
+    "targetsError": "Choose at least one exam so we can set the right pattern.",
+    "language": "Preferred language",
+    "submit": "Start practising"
+  },
+  "plan": {
+    "title": "Today's plan",
+    "progress": "{done} of {total} done",
+    "markDone": "Mark as done: {title}",
+    "start": "Start",
+    "allDone": "All done for today. Rest well, you've earned it.",
+    "starter": "Take a 10-question {subject} starter test",
+    "starterRef": "A short first test helps us find where to focus."
+  },
+  "exam": {
+    "title": "Exam countdown",
+    "which": "Exam",
+    "date": "Exam date",
+    "setPrompt": "Add your exam date to see how many days of practice you have.",
+    "daysLeft": "{count, plural, one {# day to go} other {# days to go}}",
+    "weeks": "About {count, plural, one {# week} other {# weeks}} of practice left",
+    "today": "Exam day. You have prepared for this.",
+    "passed": "This date has passed. Pick your next exam date.",
+    "note": "You set this date. Check the official notice for the exact schedule."
+  },
+  "focus": {
+    "title": "Focus timer",
+    "length": "Session length",
+    "minutes": "{n} min",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "reset": "Reset",
+    "done": "Session complete. Take a short break.",
+    "ringAria": "{time} remaining",
+    "sessions": "{count, plural, =0 {No focus sessions yet today} one {1 focus session today} other {# focus sessions today}}"
+  },
+  "ach": {
+    "title": "Achievements",
+    "earned": "Earned",
+    "progress": "{done} of {total}",
+    "noData": "Need a completed test",
+    "week": {
+      "title": "First full week",
+      "desc": "Study 7 days in a row"
+    },
+    "run": {
+      "title": "Three-week run",
+      "desc": "Reach a 21-day streak"
+    },
+    "chapters": {
+      "title": "Chapter explorer",
+      "desc": "Practise 20 chapters"
+    },
+    "tests": {
+      "title": "Test regular",
+      "desc": "Complete 5 tests"
+    },
+    "accuracy": {
+      "title": "Steady accuracy",
+      "desc": "Reach 65% overall accuracy"
+    }
+  },
+  "offline": {
+    "banner": "You're offline. Your progress is saved on this device and will sync when you're back."
+  },
+  "b": {
+    "back": "Dashboard",
+    "prev": "Back",
+    "next": "Next",
+    "build": "Build my test",
+    "stepOf": "Step {n} of {total}",
+    "summary": "Your test",
+    "change": "Change",
+    "notSet": "Not chosen yet",
+    "finishSteps": "Finish every step to build your test.",
+    "untimed": "No timer",
+    "bothClasses": "Both Class 11 and 12",
+    "step": {
+      "stream": "Stream",
+      "class": "Class",
+      "subject": "Subject",
+      "chapters": "Chapters and topics",
+      "pattern": "Exam pattern",
+      "type": "Question type",
+      "source": "Question source",
+      "difficulty": "Difficulty",
+      "count": "Questions and timer",
+      "language": "Language"
+    },
+    "help": {
+      "stream": "Pick the stream you are preparing for.",
+      "class": "Choose which class's chapters to draw from.",
+      "subject": "One subject per test keeps practice focused.",
+      "chapters": "Select whole chapters, or open a chapter to pick topics.",
+      "pattern": "This sets sensible defaults for question types, marking and time.",
+      "type": "Choose one type, or a mix like the real paper.",
+      "source": "Where the questions come from.",
+      "difficulty": "Adaptive starts easy and moves up as you improve.",
+      "count": "Choose how many questions, and whether to time yourself.",
+      "language": "You can switch language any time during the test."
+    },
+    "need": {
+      "stream": "Pick a stream to continue.",
+      "class": "Pick at least one class.",
+      "subject": "Pick a subject to continue.",
+      "chapters": "Select at least one chapter or topic.",
+      "pattern": "Pick a pattern that covers your chapters.",
+      "type": "Pick a question type.",
+      "source": "Pick a source.",
+      "difficulty": "Pick a difficulty.",
+      "count": "Check the number of questions and the timer.",
+      "language": "Pick a language."
+    },
+    "search": "Search chapters or topics",
+    "searchPlaceholder": "e.g. Kirchhoff, ch 3, किरचॉफ",
+    "selectAll": "Select all shown",
+    "clear": "Clear",
+    "noMatch": "No chapter or topic matches your search.",
+    "chaptersSelected": "{count, plural, =0 {No chapters selected} one {# chapter selected} other {# chapters selected}}",
+    "chShort": "Ch {n}",
+    "topics": "Topics in",
+    "wholeChapter": "Select whole chapter",
+    "topicsOf": "{done} of {total} topics",
+    "chapterLevel": "Whole chapter only",
+    "pattern": {
+      "UP_BOARD": "Objective and board-style written questions",
+      "JEE_MAIN": "Single-correct and numerical questions",
+      "JEE_ADV": "Single, multi-correct and numerical questions",
+      "NEET": "Single-correct questions, +4 / −1 marking",
+      "blocked": "Not available: {subject} is not part of this exam."
+    },
+    "type": {
+      "mixed": "Mixed (like the real paper)",
+      "mixedHint": "A blend of all types this pattern uses.",
+      "mcq_single": "MCQ, single correct",
+      "mcq_multi": "MCQ, multiple correct",
+      "numerical": "Numerical / integer",
+      "assertion_reason": "Assertion and Reason",
+      "written": "Written (board style)"
+    },
+    "source": {
+      "ai": "AI-generated",
+      "aiHint": "Fresh questions, each checked by a second independent solve before you see it.",
+      "pyq": "Past-year questions only",
+      "pyqHint": "Not available yet. Past-year questions are added by admins from official papers.",
+      "mix": "Mix",
+      "mixHint": "AI questions plus any past-year questions in the bank. Objective types only.",
+      "pyqAvail": "{count} approved past-year questions are available for this subject. Asking for more gives you the ones that exist."
+    },
+    "diff": {
+      "easy": "Easy",
+      "easyHint": "Build confidence on core ideas.",
+      "medium": "Medium",
+      "mediumHint": "Typical mid-paper questions.",
+      "hard": "Hard",
+      "hardHint": "Top-of-paper challenge.",
+      "adaptive": "Adaptive",
+      "adaptiveHint": "A balanced mix that leans on medium questions."
+    },
+    "count": {
+      "label": "Number of questions"
+    },
+    "timer": {
+      "on": "Timed test",
+      "hint": "Turn off for relaxed practice with no clock.",
+      "minutes": "Time limit (minutes)",
+      "suggested": "Suggested: {min} min",
+      "range": "Enter a time between 1 and 240 minutes."
+    }
+  },
+  "gen": {
+    "title": "Building your test",
+    "doneTitle": "Your test is ready",
+    "failedTitle": "We couldn't finish your test",
+    "stage": {
+      "bank": "Looking through checked questions…",
+      "generating": "Writing new questions: {ready} of {total} ready",
+      "verifying": "Double-checking answers: {ready} of {total} ready"
+    },
+    "readyCount": "{ready} of {total} questions ready",
+    "ringAria": "{ready} of {total} questions ready",
+    "preview": "Your first question, while we finish the rest",
+    "start": "Start test",
+    "startPartial": "Start with the {ready} ready",
+    "changeSetup": "Change setup",
+    "err": {
+      "rate": "You've built a lot of tests this hour. Take a short break and try again soon.",
+      "cost": "Today's AI limit is used up. Your saved tests still work, and it resets tomorrow.",
+      "network": "We lost the connection while building your test.",
+      "invalid": "That setup can't be built.",
+      "generic": "Something went wrong while building your test.",
+      "wait": "Try again in about {min} min."
+    },
+    "notice": {
+      "regenerated": "Some questions didn't pass our accuracy check, so we're replacing them.",
+      "short": "We could verify {ready} of {total} questions. You can start with these or try again.",
+      "pyq_empty": "Not enough past-year questions are in the bank for this selection. They are added by admins from official papers."
+    }
+  },
+  "t": {
+    "pageTitle": "Test in progress",
+    "loading": "Loading your test",
+    "notFound": "We can't find this test",
+    "notFoundBody": "It may belong to another device or have been removed.",
+    "loadError": "This test didn't load",
+    "loadErrorBody": "Check your connection and try again. Anything you answered is saved.",
+    "untimed": "Practice mode, no timer",
+    "clockNotStarted": "Starting the clock…",
+    "timeLeft": "Time left: {time}",
+    "fiveMinutes": "5 minutes left",
+    "sync": {
+      "saved": "Saved",
+      "saving": "Saving…",
+      "offline": "Offline. Saved on this device",
+      "error": "Can't reach server. Retrying"
+    },
+    "questionOf": "Question {n} of {total}",
+    "questionN": "Question {n}",
+    "goToQuestion": "Go to question {n}",
+    "marks": "{n} marks",
+    "langThisQuestion": "Language for this question",
+    "pickOne": "Choose one answer",
+    "pickMany": "Choose all correct answers",
+    "numAnswer": "Your answer",
+    "numHint": "Enter a number. Decimals and e-notation like 1.6e-19 are fine.",
+    "prev": "Previous",
+    "mark": "Mark for review",
+    "unmark": "Remove review mark",
+    "clear": "Clear response",
+    "saveNext": "Save and next",
+    "paletteOpen": "Questions",
+    "close": "Close",
+    "palette": "Question palette",
+    "state": {
+      "not_visited": "Not visited",
+      "not_answered": "Not answered",
+      "answered": "Answered",
+      "marked": "Marked for review",
+      "answered_marked": "Answered and marked for review"
+    },
+    "shortcuts": "Keyboard shortcuts",
+    "key": {
+      "choose": "choose an option",
+      "next": "next question",
+      "prev": "previous question",
+      "mark": "mark for review"
+    },
+    "submit": {
+      "button": "Submit",
+      "title": "Submit your test?",
+      "summary": "You answered {answered} of {total} questions.",
+      "unanswered": "{count, plural, one {# question has no answer} other {# questions have no answer}}",
+      "marked": "{count, plural, one {# question is marked for review} other {# questions are marked for review}}",
+      "allGood": "Every question has an answer and nothing is marked.",
+      "final": "After you submit you can't change your answers.",
+      "keep": "Keep working",
+      "confirm": "Submit test",
+      "sending": "Submitting…",
+      "offline": "You're offline. Your answers are saved and the test will submit by itself when you're back online.",
+      "error": "We couldn't submit just now. Your answers are safe. Please try again."
+    },
+    "done": {
+      "title": "Test submitted",
+      "body": "Your answers are safely stored. Scores, step-by-step explanations and your study plan arrive in the next update.",
+      "home": "Back to dashboard"
+    },
+    "written": {
+      "type": "Write your answer",
+      "mathTools": "Maths and chemistry symbols",
+      "placeholder": "Write each step. Put maths between dollar signs, like $F = ma$.",
+      "mathHint": "Use the buttons to insert fractions, roots and formulas.",
+      "preview": "Preview",
+      "photos": "Or add photos of your handwritten answer",
+      "photosHint": "Up to {max} pages. Photos are resized on your phone to save data.",
+      "camera": "Take photo",
+      "gallery": "Choose from gallery",
+      "photoTooBig": "That photo is too large. Try again with better light and less zoom.",
+      "pageAlt": "Handwritten page {n}",
+      "page": "Page {n}",
+      "remove": "Remove",
+      "uploadPending": "Photos are saved on this device and will upload when the connection allows."
+    }
+  },
+  "res": {
+    "loading": "Loading your results",
+    "score": {
+      "marks": "Marks scored",
+      "ringAria": "{marks} marks out of {max}",
+      "pending": "{count, plural, one {# written question is} other {# written questions are}} waiting for AI evaluation and not counted in this score yet.",
+      "markingNote": "Scored with this exam's marking scheme as it was when you submitted.",
+      "estimated": "{marks} of {max} written-answer marks are AI-estimated and may change after a recheck."
+    },
+    "outcome": {
+      "correct": "Correct",
+      "incorrect": "Incorrect",
+      "partial": "Partly correct",
+      "skipped": "Not attempted",
+      "pending": "Awaiting evaluation"
+    },
+    "breakdown": {
+      "title": "Where your marks came from",
+      "by": "Group results by",
+      "summary": "{n} groups, lowest accuracy first. Lowest: {lowest}.",
+      "tableRegion": "Results table, scrolls sideways",
+      "caption": "Accuracy, counts, marks and time for each group, lowest accuracy first."
+    },
+    "level": {
+      "subject": "Subject",
+      "chapter": "Chapter",
+      "topic": "Topic"
+    },
+    "col": {
+      "accuracy": "Accuracy",
+      "counts": "Right / wrong / skipped",
+      "marks": "Marks",
+      "time": "Time / target"
+    },
+    "counts": "{correct} / {incorrect} / {skipped}",
+    "noneAttempted": "None attempted",
+    "fewQuestions": "Only {n} attempted, so treat this as a rough guide.",
+    "stat": {
+      "accAttempted": "Accuracy on attempted",
+      "accAttemptedNote": "{correct} of {attempted} correct",
+      "accOverall": "Accuracy overall",
+      "accOverallNote": "Out of all {total} questions",
+      "time": "Average time per question",
+      "timeTarget": "Target: {target}",
+      "timeUnder": "{sec} sec under target",
+      "timeOver": "{sec} sec over target"
+    },
+    "guess": {
+      "title": "Guessing pattern",
+      "none": "No wrong answer came unusually fast, which suggests you were reading and reasoning.",
+      "some": "{count, plural, one {# wrong answer was} other {# wrong answers were}} given in under {pct}% of the target time, which often means a guess. Review them first."
+    },
+    "goToQuestion": "Review question {n}",
+    "ins": {
+      "title": "Insights for you",
+      "loading": "Reading your results…",
+      "empty": "Answer a few questions to unlock insights.",
+      "strengths": "What went well",
+      "focus": "Where to focus next",
+      "plan": "Your 7-day plan",
+      "next": "Next recommended test",
+      "ncert": "Class {cls} · Ch {ch}",
+      "startFocused": "Start {count}-question focused test",
+      "startNext": "Start {count}-question test",
+      "day": "Day {n}",
+      "minutes": "About {n} min",
+      "aiNote": "Written by AI from your results, using only the chapters you were tested on. Check it against your textbook.",
+      "rulesNote": "Built directly from your scores. AI guidance wasn't available just now."
+    },
+    "rev": {
+      "title": "Question review",
+      "filter": "Filter questions",
+      "f": {
+        "all": "All",
+        "wrong": "Wrong",
+        "skipped": "Skipped",
+        "marked": "Marked",
+        "pending": "Awaiting evaluation"
+      },
+      "correctAnswer": "Correct answer",
+      "yourAnswer": "Your answer",
+      "noAnswer": "No answer",
+      "photos": "{n, plural, one {# photo page} other {# photo pages}} attached",
+      "pendingNote": "AI evaluation with step-wise marks arrives in the next update. Compare with the model solution below.",
+      "markingScheme": "Marking scheme",
+      "commonMistake": "Common mistake: why this option was tempting",
+      "solution": "Step-by-step solution",
+      "concept": "Concept tested",
+      "ncert": "NCERT reference",
+      "time": "Time spent",
+      "fast": "answered very quickly"
+    },
+    "tag": {
+      "title": "Why did this go wrong? Your note improves your insights.",
+      "error": "Couldn't save that tag. Please try again."
+    },
+    "report": {
+      "button": "Report an error",
+      "reported": "Reported. Thank you",
+      "title": "Report an error in this question",
+      "reason": "What's wrong?",
+      "note": "Details (optional)",
+      "send": "Send report",
+      "cancel": "Cancel",
+      "thanks": "Thank you. A teacher will review this question.",
+      "error": "Couldn't send the report. Please try again.",
+      "r": {
+        "wrong_answer": "The correct answer is wrong",
+        "unclear": "The question is unclear",
+        "wrong_translation": "Hindi and English don't match",
+        "out_of_syllabus": "It's outside my syllabus",
+        "other": "Something else"
+      }
+    }
+  },
+  "ev": {
+    "intro": "Get step-by-step marks from the AI examiner. Your photos or typed answer are read first, and you check the text before anything is graded.",
+    "start": "Evaluate my answer",
+    "reading": "Reading your answer…",
+    "checkTitle": "Check what we read, and fix any mistakes",
+    "checkTyped": "This is the answer you typed. Edit it if you like, then grade it.",
+    "checkPhoto": "We read this from your photo. Handwriting can be misread, so correct anything wrong. You will be marked on this text.",
+    "grade": "Grade my answer",
+    "grading": "Grading…",
+    "gradesLeft": "{n} grading attempts left",
+    "label": "AI-estimated marks",
+    "conf": {
+      "low": "Low confidence",
+      "medium": "Medium confidence",
+      "high": "High confidence"
+    },
+    "disclaimer": "This is an estimate by an AI examiner, not an official mark. If you disagree, request a recheck.",
+    "stepsRegion": "Marks for each step, scrolls sideways",
+    "stepsCaption": "Marks awarded for each step of the marking scheme, with the evidence found in your answer.",
+    "col": {
+      "step": "Step",
+      "marks": "Marks",
+      "evidence": "Found in your answer"
+    },
+    "missing": "Steps with no marks: {steps}",
+    "presentation": "Presentation",
+    "p": {
+      "units": "Units",
+      "final": "Final answer",
+      "diagram": "Diagram",
+      "highlight": "Final answer highlighted"
+    },
+    "modelAnswer": "Model answer",
+    "editAgain": "Edit and grade again ({n} left)",
+    "recheck": "Request recheck",
+    "rechecked": "Recheck requested",
+    "err": {
+      "limit": "This answer has been graded the maximum number of times.",
+      "empty": "There is no answer to evaluate.",
+      "llm": "We couldn't read or grade this right now. Your answer is saved; please try again in a moment.",
+      "network": "No connection. Please try again.",
+      "too_long": "That answer is too long to grade.",
+      "not_found": "We couldn't find this answer.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "labelTeacher": "Teacher-reviewed marks",
+    "disclaimerTeacher": "A teacher checked these marks after your recheck request.",
+    "recheckedDone": "Rechecked by a teacher"
+  },
+  "pyq": {
+    "aiExplanation": "AI explanation",
+    "source": "From {exam} {year}, question {no}",
+    "badge": "Past-year question · {exam} {year}"
+  },
+  "auth": {
+    "modeLabel": "Sign in or create an account",
+    "tab": {
+      "signin": "Sign in",
+      "signup": "Create account"
+    },
+    "title": {
+      "signin": "Welcome back",
+      "signup": "Create your account"
+    },
+    "keepData": "Your tests and results so far on this device stay with you.",
+    "name": "Your name (optional)",
+    "email": "Email",
+    "password": "Password",
+    "show": "Show password",
+    "hide": "Hide password",
+    "showShort": "Show",
+    "hideShort": "Hide",
+    "passwordHint": "At least 8 characters. Avoid easy ones like 12345678.",
+    "working": "Please wait…",
+    "submit": {
+      "signin": "Sign in",
+      "signup": "Create account"
+    },
+    "noReset": "Password reset is not available yet. Please keep your password safe.",
+    "err": {
+      "invalid_email": "That email address doesn't look right.",
+      "weak_password": "Choose a password with at least 8 characters that isn't easy to guess.",
+      "email_taken": "An account with this email already exists. Try signing in.",
+      "bad_credentials": "Email or password is not correct.",
+      "locked": "Too many tries. Please wait a few minutes and try again.",
+      "already_signed_in": "You are already signed in.",
+      "network": "No connection. Please try again.",
+      "generic": "Something went wrong. Please try again."
+    },
+    "account": {
+      "title": "Your account",
+      "guestTitle": "You are using Nexus CBT without an account"
+    },
+    "guestNudge": {
+      "body": "Create a free account to keep your tests and results safe and open them on any phone.",
+      "cta": "Create account"
+    },
+    "pw": {
+      "title": "Change password",
+      "current": "Current password",
+      "new": "New password",
+      "submit": "Change password",
+      "done": "Password changed. Other devices have been signed out.",
+      "wrong": "Your current password is not correct.",
+      "note": "Changing your password signs you out everywhere else."
+    },
+    "menu": {
+      "signout": "Sign out",
+      "signin": "Sign in or create account",
+      "account": "Your account"
+    },
+    "guestName": "student",
+    "saveProgress": "Create a free account to keep this result and see it on any phone."
+  }
+}

@@ -1,0 +1,37 @@
+- generic [active] [ref=f11e1]:
+  - link "Skip to main content मुख्य सामग्री पर जाएँ" [ref=f11e2] [cursor=pointer]:
+    - /url: "#main"
+    - generic [ref=f11e3]:
+      - generic [ref=f11e4]: Skip to main content
+      - generic [ref=f11e5]: मुख्य सामग्री पर जाएँ
+  - status
+  - banner [ref=f11e6]:
+    - generic [ref=f11e7]:
+      - generic [ref=f11e9]:
+        - paragraph [ref=f11e10]: Nexus CBT
+        - heading "Good afternoon, Aarav नमस्कार, आरव" [level=1] [ref=f11e11]:
+          - generic [ref=f11e12]:
+            - generic [ref=f11e13]: Good afternoon, Aarav
+            - generic [ref=f11e14]: नमस्कार, आरव
+      - generic [ref=f11e15]:
+        - radiogroup "Stream" [ref=f11e16]:
+          - radio "Physics, Chemistry, Mathematics" [ref=f11e17]: PCM
+          - radio "Physics, Chemistry, Biology" [checked] [ref=f11e18]: PCB
+        - generic [ref=f11e19]: Class 12 · कक्षा 12
+        - generic [ref=f11e21]:
+          - generic [ref=f11e22]:
+            - generic [ref=f11e23]: Target · लक्ष्य
+            - text: ":"
+          - text: NEET
+        - generic [ref=f11e24]:
+          - radiogroup "Content language" [ref=f11e25]:
+            - radio "English" [ref=f11e26]: EN
+            - radio "हिन्दी" [ref=f11e27]: हिं
+            - radio "English and हिन्दी" [checked] [ref=f11e28]: Both
+          - button "Account menu" [ref=f11e30]: A
+  - main [ref=f11e31]:
+    - status [ref=f11e33]:
+      - generic [ref=f11e34]:
+        - generic [ref=f11e35]: Loading your dashboard
+        - generic [ref=f11e36]: आपका डैशबोर्ड लोड हो रहा है
+  - alert [ref=f11e111]

@@ -1,0 +1,88 @@
+- generic [active] [ref=f9e1]:
+  - main [ref=f9e2]:
+    - generic [ref=f9e3]:
+      - generic [ref=f9e4]:
+        - generic [ref=f9e5]:
+          - heading "Let's set up your practice आइए आपका अभ्यास तैयार करें" [level=1] [ref=f9e6]:
+            - generic [ref=f9e7]:
+              - generic [ref=f9e8]: Let's set up your practice
+              - generic [ref=f9e9]: आइए आपका अभ्यास तैयार करें
+          - paragraph [ref=f9e10]:
+            - generic [ref=f9e11]:
+              - generic [ref=f9e12]: Four quick choices. You can change them any time.
+              - generic [ref=f9e13]: चार छोटे विकल्प। आप इन्हें कभी भी बदल सकते हैं।
+        - radiogroup "Content language" [ref=f9e14]:
+          - radio "English" [ref=f9e15]: EN
+          - radio "हिन्दी" [ref=f9e16]: हिं
+          - radio "English and हिन्दी" [checked] [ref=f9e17]: Both
+      - generic [ref=f9e18]:
+        - group "Your stream आपकी स्ट्रीम" [ref=f9e19]:
+          - generic [ref=f9e21]:
+            - generic [ref=f9e22]: Your stream
+            - generic [ref=f9e23]: आपकी स्ट्रीम
+          - generic [ref=f9e24]:
+            - generic [ref=f9e25] [cursor=pointer]:
+              - radio "PCM Physics, Chemistry, Mathematics भौतिक विज्ञान, रसायन विज्ञान, गणित" [checked] [ref=f9e26]
+              - generic [ref=f9e30]:
+                - generic [ref=f9e31]: PCM
+                - generic [ref=f9e33]:
+                  - generic [ref=f9e34]: Physics, Chemistry, Mathematics
+                  - generic [ref=f9e35]: भौतिक विज्ञान, रसायन विज्ञान, गणित
+            - generic [ref=f9e36] [cursor=pointer]:
+              - radio "PCB Physics, Chemistry, Biology भौतिक विज्ञान, रसायन विज्ञान, जीव विज्ञान" [ref=f9e37]
+              - generic [ref=f9e39]:
+                - generic [ref=f9e40]: PCB
+                - generic [ref=f9e42]:
+                  - generic [ref=f9e43]: Physics, Chemistry, Biology
+                  - generic [ref=f9e44]: भौतिक विज्ञान, रसायन विज्ञान, जीव विज्ञान
+        - group "Your class आपकी कक्षा" [ref=f9e45]:
+          - generic [ref=f9e47]:
+            - generic [ref=f9e48]: Your class
+            - generic [ref=f9e49]: आपकी कक्षा
+          - generic [ref=f9e50]:
+            - generic [ref=f9e51] [cursor=pointer]:
+              - radio "Class 11 कक्षा 11" [ref=f9e52]
+              - generic [ref=f9e56]:
+                - generic [ref=f9e57]: Class 11
+                - generic [ref=f9e58]: कक्षा 11
+            - generic [ref=f9e59] [cursor=pointer]:
+              - radio "Class 12 कक्षा 12" [checked] [ref=f9e60]
+              - generic [ref=f9e66]:
+                - generic [ref=f9e67]: Class 12
+                - generic [ref=f9e68]: कक्षा 12
+        - group "Target exams (choose one or more) लक्षित परीक्षाएँ (एक या अधिक चुनें)" [ref=f9e69]:
+          - generic [ref=f9e71]:
+            - generic [ref=f9e72]: Target exams (choose one or more)
+            - generic [ref=f9e73]: लक्षित परीक्षाएँ (एक या अधिक चुनें)
+          - generic [ref=f9e74]:
+            - generic [ref=f9e75] [cursor=pointer]:
+              - checkbox "UP Boardयूपी बोर्ड" [ref=f9e76]
+              - generic [ref=f9e78]: UP Board · यूपी बोर्ड
+            - generic [ref=f9e81] [cursor=pointer]:
+              - checkbox "JEE Mainजेईई मेन" [ref=f9e82]
+              - generic [ref=f9e84]: JEE Main · जेईई मेन
+            - generic [ref=f9e87] [cursor=pointer]:
+              - checkbox "JEE Advancedजेईई एडवांस्ड" [ref=f9e88]
+              - generic [ref=f9e90]: JEE Advanced · जेईई एडवांस्ड
+            - generic [ref=f9e93] [cursor=pointer]:
+              - checkbox "NEETनीट" [ref=f9e94]
+              - generic [ref=f9e96]: NEET · नीट
+        - group "Preferred language पसंदीदा भाषा" [ref=f9e99]:
+          - generic [ref=f9e101]:
+            - generic [ref=f9e102]: Preferred language
+            - generic [ref=f9e103]: पसंदीदा भाषा
+          - generic [ref=f9e104]:
+            - generic [ref=f9e105] [cursor=pointer]:
+              - radio "English" [ref=f9e106]
+              - generic [ref=f9e108]: English
+            - generic [ref=f9e109] [cursor=pointer]:
+              - radio "हिन्दी" [ref=f9e110]
+              - generic [ref=f9e112]: हिन्दी
+            - generic [ref=f9e113] [cursor=pointer]:
+              - radio "English + हिन्दी" [checked] [ref=f9e114]
+              - generic [ref=f9e118]: English + हिन्दी
+        - button "Start practising अभ्यास शुरू करें" [ref=f9e119]:
+          - generic [ref=f9e120]:
+            - generic [ref=f9e121]: Start practising
+            - generic [ref=f9e122]: अभ्यास शुरू करें
+  - alert [ref=f9e123]

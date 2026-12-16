@@ -1,0 +1,12 @@
+[      36ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[      70ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[      79ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[     127ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[     132ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   17387ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   17430ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   24967ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=9V-jFZWLOCDioz2CzRurW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[   25970ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=9V-jFZWLOCDioz2CzRurW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[   26971ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=9V-jFZWLOCDioz2CzRurW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[   27973ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=9V-jFZWLOCDioz2CzRurW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[   28976ms] [ERROR] WebSocket connection to 'ws://localhost:3100/_next/hmr?id=9V-jFZWLOCDioz2CzRurW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256

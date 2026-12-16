@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+/* Design tokens. Dark is the default and only theme in Phase 1. */
+:root {
+  --bg: #0b0f17;
+  --surface: #121826;
+  --surface-raised: #1a2232;
+  --surface-hover: #212b3f;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #e6eaf2;
+  --text-secondary: #9aa4b2;
+  /* Spec value #6B7585 measures 3.4-4.1:1 on our surfaces (needs 4.5:1); lightened to pass AA on all four. */
+  --text-muted: #8a94a5;
+
+  --brand: #a5b4fc;
+  --brand-hover: #bcc7fd;
+
+  --physics: #60a5fa;
+  --chemistry: #c084fc;
+  --maths: #fbbf24;
+  --biology: #34d399;
+
+  --correct: #34d399;
+  --incorrect: #fb7185;
+  --skipped: #94a3b8;
+  --review: #a78bfa;
+  --warn: #fbbf24;
+
+  --mistake-conceptual: #818cf8;
+  --mistake-calculation: #2dd4bf;
+  --mistake-misread: #f472b6;
+  --mistake-time: #fb923c;
+  --mistake-skipped: #94a3b8;
+
+  color-scheme: dark;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  font-family: Inter, "Noto Sans Devanagari", "Nirmala UI", "Devanagari Sangam MN", system-ui, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Devanagari matras clip at 1.6; every Hindi element gets more room. */
+:lang(hi) {
+  line-height: 1.75;
+}
+
+/* One focus treatment for everything interactive. The offset gap is transparent, so it
+   always matches whatever surface the control sits on. */
+:where(a, button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Every horizontally scrolling table wrapper is role="region" tabindex="0". Making it a positioning context stops
+   absolutely-positioned screen-reader-only text inside the table (captions, hidden headers) from escaping the
+   scroller's clip and stretching the whole page sideways. */
+[role="region"][tabindex="0"] {
+  position: relative;
+}
+
+::selection {
+  background: rgba(165, 180, 252, 0.3);
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes skeleton {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-pop-in {
+  animation: pop-in 200ms ease-out both;
+}
+
+.skeleton {
+  background: var(--surface-raised);
+  border-radius: 0.5rem;
+  animation: skeleton 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .skeleton {
+    animation: none;
+  }
+}

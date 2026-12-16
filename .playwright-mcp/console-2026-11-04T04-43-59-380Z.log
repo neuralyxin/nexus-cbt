@@ -1,0 +1,117 @@
+[     454ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[     460ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[    1632ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3400/api/attempts/cmw1mt04c0005uj7g93qqeqnr/insights:0
+[   66651ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   66681ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   97439ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  112912ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  138825ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  177007ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  185983ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[  186020ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 1768471ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 1806752ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 1851710ms] [LOG] [Fast Refresh] done in 1785060ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 1880658ms] [ERROR] Failed to load resource: net::ERR_INCOMPLETE_CHUNKED_ENCODING @ http://localhost:3400/attempts/cmw1mt04c0005uj7g93qqeqnr/results?_rsc=tMYs6IgFxszTZU-U:0
+[ 1880658ms] [ERROR] Failed to fetch RSC payload for http://localhost:3400/attempts/cmw1mt04c0005uj7g93qqeqnr/results. Falling back to browser navigation. TypeError: network error @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1036
+[ 1880661ms] [ERROR] WebSocket is already in CLOSING or CLOSED state. @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1553
+[ 1880663ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/__nextjs_original-stack-frames:0
+[ 1887313ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 1887321ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 1944975ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 4252142ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[ 6589099ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11179815ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11179884ms] [LOG] [Fast Refresh] done in 171ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11249420ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11249448ms] [LOG] [Fast Refresh] done in 5ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254223ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254250ms] [LOG] [Fast Refresh] done in 3ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254268ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254270ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254325ms] [LOG] [Fast Refresh] done in 6ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254361ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11254370ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11296695ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11296725ms] [LOG] [Fast Refresh] done in 2ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11341053ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11341105ms] [LOG] [Fast Refresh] done in 7ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11364206ms] [LOG] [Fast Refresh] done in 7ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11364414ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11364421ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11391343ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11391371ms] [LOG] [Fast Refresh] done in 4ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11392506ms] [LOG] [Fast Refresh] done in 4ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11392604ms] [LOG] [Fast Refresh] done in 4ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11439795ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11439839ms] [LOG] [Fast Refresh] done in 5ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11441755ms] [LOG] [Fast Refresh] done in 5ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11441844ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11441863ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11444443ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3400/api/admin/glossary:0
+[11467020ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11467050ms] [LOG] [Fast Refresh] done in 5ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11468065ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11468070ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[11470324ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3400/api/admin/glossary:0
+[11479575ms] [ERROR] Failed to load resource: the server responded with a status of 400 (Bad Request) @ http://localhost:3400/api/admin/glossary:0
+[11503409ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11504412ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11505414ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11506418ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11507422ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11512426ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11517430ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11522435ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11527439ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11532443ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11537449ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[11542455ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=paLmBF3_GPwCBxYgq-fSZ' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20394616ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20394647ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20684147ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20684398ms] [LOG] [Fast Refresh] done in 353ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20684430ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20684439ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20743121ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20743174ms] [LOG] [Fast Refresh] done in 7ms @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20745376ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20745384ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20761090ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20761096ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20763408ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20764412ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20765415ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20766419ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20767422ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20772426ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20777431ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20782437ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=5PJdjRcpPvFFfkpv8I8NW' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[20787441ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20790990ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20790996ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20795957ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20795964ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[20809730ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[23184203ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[23184225ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[23184232ms] [LOG] [HMR] connected @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[23198295ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23199298ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23200300ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23201302ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23202305ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23207312ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23212316ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23217320ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23222324ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23227328ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23232332ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256
+[23237335ms] [ERROR] WebSocket connection to 'ws://localhost:3400/_next/hmr?id=KMgdvbDwSPlfWFNldqZto' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3400/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16256

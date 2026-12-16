@@ -1,0 +1,45 @@
+[      57ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[      66ms] [LOG] [HMR] connected @ http://localhost:3100/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:760
+[   28350ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:7:9)
+    at eval (eval at evaluate (:370:30), <anonymous>:4:50)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+[   28501ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:9:9)
+    at async eval (eval at evaluate (:370:30), <anonymous>:4:30)
+    at async <anonymous>:381:23
+[   28654ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:10:9)
+    at async eval (eval at evaluate (:370:30), <anonymous>:4:30)
+    at async <anonymous>:381:23
+[   28806ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:12:9)
+    at async eval (eval at evaluate (:370:30), <anonymous>:4:30)
+    at async <anonymous>:381:23
+[   28957ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:13:9)
+    at async eval (eval at evaluate (:370:30), <anonymous>:4:30)
+    at async <anonymous>:381:23
+[   29107ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:13:25)
+    at async eval (eval at evaluate (:370:30), <anonymous>:4:30)
+    at async <anonymous>:381:23
+[   29259ms] TypeError: el?.closest is not a function
+    at TestScreen.useEffect.onKey (http://localhost:3100/_next/static/chunks/src_0dcq5gkwscj_o._.js:1545:29)
+    at key (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:3:35)
+    at eval (eval at <anonymous> (eval at evaluate (:370:30)), <anonymous>:15:9)
+    at async eval (eval at evaluate (:370:30), <anonymous>:4:30)
+    at async <anonymous>:381:23

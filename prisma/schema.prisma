@@ -1,0 +1,310 @@
+// Phase 2 slice of the data model: identity, question bank, tests, attempts, and LLM usage.
+// Syllabus and glossary are versioned files in src/data until the Phase 4 admin editor exists.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url       = env("DATABASE_URL")
+  // Migrations need a direct (non-pooled) connection; hosted providers give two strings.
+  directUrl = env("DIRECT_URL")
+}
+
+enum QuestionSource {
+  ai_generated
+  pyq
+}
+
+enum QuestionType {
+  mcq_single
+  mcq_multi
+  numerical
+  assertion_reason
+  written
+}
+
+enum Difficulty {
+  easy
+  medium
+  hard
+}
+
+enum QuestionStatus {
+  unverified
+  verified
+  flagged
+}
+
+enum AttemptStatus {
+  in_progress
+  submitted
+}
+
+// Mirrors the NTA palette legend.
+enum AnswerState {
+  not_visited
+  not_answered
+  answered
+  marked
+  answered_marked
+}
+
+/// Guest identity from a signed cookie until phone-OTP / Google auth lands.
+model User {
+  id        String     @id @default(cuid())
+  createdAt DateTime   @default(now())
+  /// Set when a guest creates an account. Lower-cased; unique. Null for guests.
+  email         String?  @unique
+  /// "scrypt$N$r$p$salt$hash". Never returned by any endpoint.
+  passwordHash  String?
+  name          String?
+  /// Bumped when the password changes; cookies carry it, so old sessions stop working.
+  sessionVersion Int      @default(0)
+  tests     Test[]
+  attempts  Attempt[]
+  usage     UsageLog[]
+  flags     Flag[]
+  insights  Insight[]
+}
+
+model Question {
+  id             String         @id @default(uuid())
+  source         QuestionSource
+  /// Set by the server for PYQs only; the model never writes this.
+  pyq            Json?
+  classLevel     Int
+  subject        String
+  chapterId      String
+  topicIds       String[]
+  ncertRef       Json
+  type           QuestionType
+  difficulty     Difficulty
+  examTags       String[]
+  question       Json
+  options        Json?
+  answer         String
+  solution       Json
+  optionRationale Json?
+  markingScheme  Json?
+  concepts       String[]
+  status         QuestionStatus @default(unverified)
+  /// Hash of normalised English stem, to reject duplicates.
+  contentHash    String         @unique
+  createdAt      DateTime       @default(now())
+  testQuestions  TestQuestion[]
+  flags          Flag[]
+
+  @@index([chapterId, type, difficulty, status])
+  @@index([subject, classLevel])
+}
+
+model Test {
+  id          String         @id @default(cuid())
+  userId      String
+  user        User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  config      Json
+  pattern     String
+  /// Null when the timer is off (practice mode).
+  durationSec Int?
+  createdAt   DateTime       @default(now())
+  questions   TestQuestion[]
+  attempts    Attempt[]
+
+  @@index([userId, createdAt])
+}
+
+model TestQuestion {
+  id         String   @id @default(cuid())
+  testId     String
+  test       Test     @relation(fields: [testId], references: [id], onDelete: Cascade)
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id])
+  position   Int
+
+  @@unique([testId, position])
+}
+
+model Attempt {
+  id           String        @id @default(cuid())
+  testId       String
+  test         Test          @relation(fields: [testId], references: [id], onDelete: Cascade)
+  userId       String
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  status       AttemptStatus @default(in_progress)
+  /// Set by POST /begin when the student opens the test; null while questions are still generating.
+  startedAt    DateTime?
+  createdAt    DateTime      @default(now())
+  submittedAt  DateTime?
+  /// Seconds left on the timer at last sync; null when untimed.
+  remainingSec Int?
+  currentIndex Int           @default(0)
+  /// Bumped on every accepted sync; clients send the version they last saw.
+  version      Int           @default(0)
+  /// Scored snapshot written at submit time (see src/lib/scoring.ts). Keeps old results stable when marking schemes change.
+  result       Json?
+  answers      Answer[]
+  uploads      Upload[]
+  insight      Insight?
+  flags        Flag[]
+  evaluations  Evaluation[]
+
+  @@index([userId, status])
+}
+
+model Answer {
+  id           String      @id @default(cuid())
+  attemptId    String
+  attempt      Attempt     @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  questionId   String
+  /// Selected option ids, a number, or written text and photo keys, depending on question type.
+  response     Json?
+  state        AnswerState @default(not_visited)
+  timeSpentSec Int         @default(0)
+  /// Student-tagged cause of a mistake: conceptual | calculation | misread | time | skipped. Feeds Weakness Analysis.
+  mistakeType  String?
+  updatedAt    DateTime    @updatedAt
+
+  @@unique([attemptId, questionId])
+}
+
+/// One row per LLM call; drives the per-user daily cost cap and the Phase 4 cost dashboard.
+model UsageLog {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind         String
+  inputTokens  Int
+  outputTokens Int
+  /// Millionths of a US dollar, so sums stay integer.
+  costMicros   Int
+  createdAt    DateTime @default(now())
+
+  @@index([userId, createdAt])
+  @@index([createdAt])
+}
+
+/// Shared login/admin throttles. Keys are SHA-256 digests so email addresses and client IPs are not stored.
+model RateLimitCounter {
+  key       String   @id
+  count     Int
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}
+
+/// Handwritten-answer photos for written questions (max 3 per question, enforced in the API).
+/// Stored in Postgres for now; move to object storage if volume grows.
+model Upload {
+  id         String   @id @default(cuid())
+  attemptId  String
+  attempt    Attempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  questionId String
+  mime       String
+  data       Bytes
+  createdAt  DateTime @default(now())
+
+  @@index([attemptId, questionId])
+}
+
+enum FlagStatus {
+  open
+  resolved
+  dismissed
+}
+
+/// "Report an error" from the review screen; lands in the admin review queue (Phase 4).
+model Flag {
+  id         String     @id @default(cuid())
+  userId     String
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  questionId String
+  question   Question   @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  attemptId  String?
+  attempt    Attempt?   @relation(fields: [attemptId], references: [id], onDelete: SetNull)
+  reason     String
+  note       String?
+  status     FlagStatus @default(open)
+  createdAt  DateTime   @default(now())
+
+  @@unique([userId, questionId, reason])
+  @@index([status, createdAt])
+}
+
+/// Structured AI insights for one attempt, cached so reopening a result never re-spends tokens.
+model Insight {
+  id        String   @id @default(cuid())
+  attemptId String   @unique
+  attempt   Attempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  data      Json
+  /// "ai" when the model wrote the guidance, "rules" when only the computed fallback was available.
+  source    String
+  model     String?
+  createdAt DateTime @default(now())
+}
+
+/// AI evaluation of one written answer, graded against the question's step-wise marking scheme.
+/// Marks are estimates: they are always labelled "AI-estimated" and can be sent for recheck.
+model Evaluation {
+  id               String   @id @default(cuid())
+  attemptId        String
+  attempt          Attempt  @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  questionId       String
+  /// "transcribed" = waiting for the student to confirm the text; "graded" = marks assigned.
+  status           String
+  /// The text that was graded: typed by the student, or read from their photos and corrected by them.
+  transcript       String
+  /// "typed" | "photo" | "mixed"
+  transcriptSource String
+  /// What the vision model saw besides text: diagram present and labelled, final answer boxed.
+  observations     Json?
+  marks            Float?
+  maxMarks         Float
+  steps            Json?
+  missing          Json?
+  presentation     Json?
+  feedback         Json?
+  /// "low" | "medium" | "high"
+  confidence       String?
+  model            String?
+  /// "none" | "requested" | "resolved"
+  recheck          String   @default("none")
+  recheckNote      String?
+  /// How many times this answer has been graded; capped so "grade again until I like it" is not possible.
+  gradeCount       Int      @default(0)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@unique([attemptId, questionId])
+  @@index([recheck])
+}
+
+/// Hindi terminology used in prompts. Edited in the admin panel; seeded from src/data/glossary.ts.
+model GlossaryTerm {
+  id        String   @id @default(cuid())
+  subject   String
+  en        String
+  hi        String
+  updatedAt DateTime @updatedAt
+
+  @@unique([subject, en])
+}
+
+/// One saved revision of the syllabus. Exactly one row is active; older rows stay so a bad edit can be rolled back.
+/// The seed lives in src/data/syllabus.ts and becomes revision 1 the first time the database is used.
+model SyllabusVersion {
+  id        String   @id @default(cuid())
+  /// e.g. "upmsp-2026-27-draft.r3": a label plus a revision counter.
+  version   String   @unique
+  label     String
+  revision  Int
+  note      String?
+  data      Json
+  active    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([label, revision])
+}
